@@ -16,7 +16,7 @@ For example:
 
 <img width="1326" height="516" alt="image" src="https://github.com/user-attachments/assets/ce2293b9-555f-4f07-92a4-1d4cde8bf941" />
 
-The content of the UTP Table might look something like this:
+The content of the UTP Table might look something like this where each row in the action section defines a different property of each field list across the columns:
 
 <img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/1344859c-4eaa-439c-bafc-c2cad23f5763" />
 
