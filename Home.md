@@ -38,7 +38,7 @@ Any number of columns can be added for each piece of data that needs to be gathe
 
 The UTP that specifies the branching logic might look like this:
 
-<img width="563" height="273" alt="image" src="https://github.com/user-attachments/assets/b9c67a78-2d7f-474b-95ee-403c6cbed866" />
+<img width="564" height="302" alt="image" src="https://github.com/user-attachments/assets/4a9a1198-e808-460a-8b31-909f64182955" />
 
 
 
