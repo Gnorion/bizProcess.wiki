@@ -10,5 +10,19 @@ The (generic) output from each step is the input to the next set and serves to c
 
 Inside each table that represents a step you are free to add detailed conditions and actions that perform the work in each step.
 
-If a step requires interaction with a human (or some other asynchronous process) then the <async> UTP may be used
+If a step requires interaction with a human (or some other asynchronous process) then the <async> UTP may be used.
+
+For example:
+
+<img width="1326" height="516" alt="image" src="https://github.com/user-attachments/assets/ce2293b9-555f-4f07-92a4-1d4cde8bf941" />
+
+The content of the UTP Table might look something like this:
+
+<img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/1344859c-4eaa-439c-bafc-c2cad23f5763" />
+
+This basically defines the content and structure of a dialog with a human.
+
+
+
+
 
