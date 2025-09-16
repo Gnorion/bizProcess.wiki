@@ -40,6 +40,9 @@ The UTP that specifies the branching logic might look like this:
 
 <img width="564" height="302" alt="image" src="https://github.com/user-attachments/assets/4a9a1198-e808-460a-8b31-909f64182955" />
 
+## A more complex branching UTP that invokes a function
+
+<img width="694" height="341" alt="image" src="https://github.com/user-attachments/assets/814b6cd3-6531-4349-b055-6d243b7390b0" />
 
 
 
