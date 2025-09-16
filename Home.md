@@ -12,6 +12,8 @@ Inside each table that represents a step you are free to add detailed conditions
 
 If a step requires interaction with a human (or some other asynchronous process) then the <async> UTP may be used.
 
+An asynchronous process would be trigger that would interact with the user to present the dialog and return the results to the process (which would hibernate until that data was received)
+
 For example:
 
 <img width="1326" height="516" alt="image" src="https://github.com/user-attachments/assets/ce2293b9-555f-4f07-92a4-1d4cde8bf941" />
@@ -21,6 +23,8 @@ The content of the UTP Table might look something like this where each row in th
 <img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/1344859c-4eaa-439c-bafc-c2cad23f5763" />
 
 This basically defines the content and structure of a dialog with a human.
+
+The actual rendering of this would depend on which device (phone, tablet, laptop, desktop, browser etc) was being used.
 
 
 
