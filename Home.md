@@ -27,6 +27,11 @@ This basically defines the content and structure of a dialog with a human.
 The actual rendering of this would depend on which device (phone, tablet, laptop, desktop, browser etc) was being used.
 
 
+Any number of columns can be added for each piece of data that needs to be gathered. Any number of rows can be added to accommodate additional properties of the fields.
+
+
+
+
 
 
 
